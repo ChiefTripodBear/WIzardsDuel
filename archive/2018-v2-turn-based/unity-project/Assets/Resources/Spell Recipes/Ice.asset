@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9342d5d389d3f414899759f538e7a472, type: 3}
+  m_Name: Ice
+  m_EditorClassIdentifier: 
+  recipe: 10
+  _spellSprite: {fileID: 0}
+  _force: 15
+  _pierce: 15
+  _toughness: 5
+  _resist: 10
+  _spellCost: 30
+  hasEffect: 0
+  effectSelf: 0
+  roundCount: 0
+  effectStat: 0
+  effectValue: 1
